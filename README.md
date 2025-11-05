@@ -57,5 +57,68 @@ Traditional LLMs guess answers.
 ---
 
 ## 📁 Folder Structure
+project/
+├── data/ # Documents / knowledge files
+│ └── horoscope.txt
+├── vectorstore/ # FAISS index files
+├── app.py # Main chatbot script
+├── requirements.txt
+└── README.md
+
+
+---
+
+## ▶️ Running the Project
+
+### 1️⃣ Clone the Repo
+```bash
+git clone https://github.com/YOUR_USERNAME/RAG-PROJECT-AI-CHATBOT
+cd RAG-PROJECT-AI-CHATBOT
+
+2️⃣ Install Dependencies
+pip install -r requirements.txt
+
+3️⃣ Add Environment Variable
+
+Create a .env file and add:
+
+HUGGINGFACEHUB_API_TOKEN=YOUR_API_KEY
+
+4️⃣ Run ChatBot
+python app.py
+
+✅ Future Enhancements
+
+🖥️ Streamlit UI
+
+🧠 Memory-based chat history
+
+📑 PDF & Web-page ingestion
+
+🌐 Deployment (FastAPI / Docker)
+
+⚙️ Advanced embeddings & re-ranking
+
+⭐ Acknowledgements
+
+LangChain
+
+HuggingFace
+
+FAISS
+
+⚡ Build your own personal knowledge assistant with RAG — scalable, accurate & powerful
+
+
+---
+
+If you'd like, I can also share:
+
+📌 Streamlit UI version  
+📌 Better folder structure for production  
+📌 Code comments & notebook tutorial  
+📌 README badges + banner image  
+
+Just tell me and I’ll add it 😎
 
 
