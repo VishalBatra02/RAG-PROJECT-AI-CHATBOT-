@@ -56,14 +56,7 @@ Traditional LLMs guess answers.
 
 ---
 
-## 📁 Folder Structure
-project/
-├── data/ # Documents / knowledge files
-│ └── horoscope.txt
-├── vectorstore/ # FAISS index files
-├── app.py # Main chatbot script
-├── requirements.txt
-└── README.md
+
 
 
 ---
